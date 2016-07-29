@@ -5,7 +5,8 @@
 For more information about our development process please see our [development process] (https://github.com/eclipse/che/wiki/Development-Process) page.
 
 ## Schedule
-This release will be an Eclipse-signed and marketed release  (...or...This release will be an unsigned development release available on GitHub only).
+This release will be an marketed release.
+
 **Target Release Dates**
 - Code complete milestone: **target \<insert date>**
 - GitHub release complete (QA verified) milestone: **target \<insert date>**
