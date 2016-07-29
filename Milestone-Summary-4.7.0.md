@@ -1,5 +1,6 @@
 ## Milestone Overview
 - NOTE: This release includes changes from Eclipse Che [milestone 4.7.0]().
+- \[NOTE: This release makes changes to the following APIs:]
 
 For more information about our development process please see our [development process] (https://github.com/eclipse/che/wiki/Development-Process) page.
 
