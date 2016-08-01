@@ -47,4 +47,4 @@ The following issues are targeted for inclusion in the milestone. As issues are 
 - [x] Methods "updateAttributesById" and "updateAttributes" in the ProfileService clean up user lastName in some case of partial update [#451](https://github.com/codenvy/codenvy/issues/451)
 - [x] VSTS projects does cloning failed [#449](https://github.com/codenvy/codenvy/issues/449)
 - [x] Change default dns http://codenvy to any dns which contain dot symbol [#407](https://github.com/codenvy/codenvy/issues/407)
-- [ ] Backup subs-system removes projects of workspace in some cases [#488](https://github.com/codenvy/codenvy/issues/488)
+- [x] Backup subs-system removes projects of workspace in some cases [#488](https://github.com/codenvy/codenvy/issues/488)
