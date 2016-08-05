@@ -12,12 +12,12 @@ This release will be an Eclipse-signed and marketed release  (...or...This relea
 
 ### Schedule Detail
 #### Code complete milestone
-- [ ] Code complete
-- [ ] Smoke tests started
+- [x] Code complete
+- [x] Smoke tests started
 
 #### Release candidate created milestone
-- [ ] Release candidate created
-- [ ] Test cycles started
+- [x] Release candidate created
+- [x] Test cycles started
 - [ ] Docs reviewed
 
 #### GitHub release complete (QA verified) milestone
