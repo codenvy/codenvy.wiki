@@ -1,1 +1,1 @@
-Refer to isseue [478](https://github.com/codenvy/codenvy/issues/478) for additional information.
+Refer to issue [478](https://github.com/codenvy/codenvy/issues/478) for additional information.
