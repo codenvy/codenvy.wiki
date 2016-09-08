@@ -1,1 +1,0 @@
-Refer to issue [525](https://github.com/codenvy/codenvy/issues/525) for additional information.
