@@ -31,7 +31,7 @@ _Primary Goals_
 > * Bug fixes
 
 ##4.7.0
-_Milestone Details:_ TBD
+_Milestone Details:_ [https://github.com/codenvy/codenvy/issues/525](https://github.com/codenvy/codenvy/issues/525)
 
 _Primary Goals_
 > * Configuration for using Docker and Docker Compose inside Che workspaces
