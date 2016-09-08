@@ -24,7 +24,7 @@ _Primary Goals_
 > * Che launcher profiles to simplify managing multiple Che configurations on the same machine
 
 ##4.7.1
-_Milestone Details:_ TBD
+_Milestone Details:_ [https://github.com/codenvy/codenvy/issues/692](https://github.com/codenvy/codenvy/issues/692)
 
 _Primary Goals_
 > * Add Bitnami Express 4.13.4 stack and blank project for use with express-generator #2301
