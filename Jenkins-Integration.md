@@ -1,3 +1,4 @@
+###Configuration Information
 [Full doc](https://docs.google.com/a/codenvy.com/document/d/1UrD6ocPKJ81ZEuONRHm7ED7yYFnkuI7JhfnYxmQdm74/edit?usp=sharing)
 
 ###Source Code
