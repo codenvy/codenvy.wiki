@@ -4,7 +4,7 @@ As part of this exercise, we will provide these capabilities into a single 5.0 r
 
 
 ##5.0.0-M8
-_Milestone Details: [#1329](https://github.com/codenvy/codenvy/issues/1329)
+_Milestone Details:_ [#1329](https://github.com/codenvy/codenvy/issues/1329)
 
 _Note:_ This is a pre-GA milestone in the new 5.0 stream. There are model changes in Che 5 that make the milestone builds incompatible with the workspaces of 4.x - see the Milestone Details for more information.
 
@@ -12,7 +12,7 @@ _Primary Goals_
 > * Bug fixes and cleanup
 
 ##5.0.0-M7 
-_Milestone Details: [#1055](https://github.com/codenvy/codenvy/issues/1055)
+_Milestone Details:_ [#1055](https://github.com/codenvy/codenvy/issues/1055)
 
 _Note:_ This is a pre-GA milestone in the new 5.0 stream. There are model changes in Che 5 that make the milestone builds incompatible with the workspaces of 4.x - see the Milestone Details for more information.
 
@@ -20,15 +20,15 @@ _Primary Goals_
 > * Bug fixes and cleanup
 
 ##5.0.0-M6
-_Milestone Details: [#947](https://github.com/codenvy/codenvy/issues/947)
+_Milestone Details:_ [#947](https://github.com/codenvy/codenvy/issues/947)
 
 _Note:_ This is a pre-GA milestone in the new 5.0 stream. There are model changes in Che 5 that make the milestone builds incompatible with the workspaces of 4.x - see the Milestone Details for more information.
 
 _Primary Goals_
 > * Bug fixes and cleanup
 
-##5.0.0-M5 [#889](https://github.com/codenvy/codenvy/issues/889)
-_Milestone Details:_ TBD
+##5.0.0-M5 
+_Milestone Details:_ [#889](https://github.com/codenvy/codenvy/issues/889)
 
 _Note:_ This is a pre-GA milestone in the new 5.0 stream. There are model changes in Che 5 that make the milestone builds incompatible with the workspaces of 4.x - see the Milestone Details for more information.
 
@@ -40,7 +40,7 @@ _Primary Goals_
 
 
 ##5.0.0-M4
-_Milestone Details: [#888](https://github.com/codenvy/codenvy/issues/888)
+_Milestone Details:_ [#888](https://github.com/codenvy/codenvy/issues/888)
 
 _Note:_ This is a pre-GA milestone in the new 5.0 stream. There are model changes in Che 5 that make the milestone builds incompatible with the workspaces of 4.x - see the Milestone Details for more information.
 
@@ -49,7 +49,7 @@ _Primary Goals_
 
 
 ##5.0.0-M3
-_Milestone Details: [#780](https://github.com/codenvy/codenvy/issues/780)
+_Milestone Details:_ [#780](https://github.com/codenvy/codenvy/issues/780)
 
 _Note:_ This is a pre-GA milestone in the new 5.0 stream. There are model changes in Che 5 that make the milestone builds incompatible with the workspaces of 4.x - see the Milestone Details for more information.
 
