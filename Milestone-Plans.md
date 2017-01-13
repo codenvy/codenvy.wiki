@@ -23,9 +23,6 @@ _Milestone Details:_ https://github.com/codenvy/codenvy/issues?q=is%3Aissue+mile
 
 _Note:_ This is a pre-GA milestone in the new 5.0 stream. There are model changes in Che 5 that make the milestone builds incompatible with the workspaces of 4.x - see the Milestone Details for more information.
 
-_Primary Goals_
-> * 
-
 ##5.0.0-M8
 _Milestone Details:_ [#1329](https://github.com/codenvy/codenvy/issues/1329)
 
