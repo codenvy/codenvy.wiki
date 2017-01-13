@@ -1,3 +1,5 @@
+For past milestones, see the [Changelog](https://github.com/codenvy/codenvy/blob/master/CHANGELOG.md).
+
 As part of our 6-9 month roadmap, we are restructuring the underlying workspace model to support workspaces with multiple machines, dynamically deployed agents to make base images lighter, virtual file system so editors and IDEs can be notified of changes made by other clients, a new Chefile capability which provides a Vagrant-style workflow for Eclipse Che workspaces (which are 100% compatible with Codenvy), and consolidated support for an underlying database model.
 
 ##5.0.1 (latest)
